@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Grid Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header class="header">
+            <div class="brand">
+                <span class="logo">🐍</span>
+                <div>
+                    <h1>Snake Grid</h1>
+                    <p>Classic Arcade Game</p>
+                </div>
+            </div>
+
+            <div class="score-box">
+                <span class="score-label">SCORE</span>
+                <span id="score">0</span>
+            </div>
+        </header>
+
+        <div class="game-info">
+            <span id="status">Press START to play</span>
+            <span id="high-score">Best: 0</span>
+        </div>
+
+        <div class="board-wrapper">
+            <canvas id="game-board" width="400" height="400"></canvas>
+
+            <div id="overlay" class="overlay">
+                <h2 id="overlay-title">Snake Game</h2>
+                <p id="overlay-message">Eat food, grow longer, and avoid collisions!</p>
+                <button id="start-btn">START GAME</button>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <p>Use arrow keys or WASD to move</p>
+        </div>
+
+        <div class="mobile-controls">
+            <button class="control-btn up" data-direction="up">▲</button>
+
+            <div class="middle-controls">
+                <button class="control-btn left" data-direction="left">◀</button>
+                <button class="control-btn down" data-direction="down">▼</button>
+                <button class="control-btn right" data-direction="right">▶</button>
+            </div>
+        </div>
+
+        <footer>
+            <button id="restart-btn">↻ RESTART</button>
+            <span>Snake Grid Simulator</span>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,255 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #173329, #07110d 65%);
+    color: #e8f5ec;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 520px;
+    background: #101b16;
+    border: 1px solid #253d30;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 35px;
+}
+
+.brand h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 23px;
+    color: #8bffad;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    font-size: 11px;
+    color: #81988a;
+    margin-top: 4px;
+}
+
+.score-box {
+    background: #1b2b22;
+    border: 1px solid #31563c;
+    border-radius: 12px;
+    padding: 10px 18px;
+    text-align: center;
+}
+
+.score-label {
+    display: block;
+    font-size: 10px;
+    color: #9db5a2;
+    letter-spacing: 2px;
+}
+
+#score {
+    display: block;
+    font-size: 25px;
+    font-weight: 700;
+    color: #8bffad;
+    margin-top: 4px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: #9fb5a5;
+}
+
+#status {
+    color: #8bffad;
+}
+
+.board-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 2px solid #345b40;
+    background: #07110d;
+    box-shadow: 0 0 22px rgba(65, 255, 130, 0.08);
+}
+
+#game-board {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 12, 8, 0.88);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    backdrop-filter: blur(4px);
+}
+
+.overlay h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 26px;
+    color: #8bffad;
+    margin-bottom: 12px;
+}
+
+.overlay p {
+    color: #a8b9ad;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.overlay.hidden {
+    display: none;
+}
+
+button {
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#start-btn {
+    background: #73f59a;
+    color: #08130b;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#start-btn:hover {
+    background: #9dffb9;
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(115, 245, 154, 0.3);
+}
+
+.controls-info {
+    text-align: center;
+    color: #82998a;
+    font-size: 12px;
+    margin: 18px 0;
+}
+
+.mobile-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.middle-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.control-btn {
+    width: 55px;
+    height: 48px;
+    background: #1b2b22;
+    color: #8bffad;
+    border: 1px solid #345b40;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.control-btn:hover,
+.control-btn:active {
+    background: #2b4935;
+    transform: scale(0.95);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #253d30;
+    padding-top: 18px;
+    color: #73877a;
+    font-size: 11px;
+}
+
+#restart-btn {
+    background: transparent;
+    color: #8bffad;
+    border: 1px solid #345b40;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 11px;
+}
+
+#restart-btn:hover {
+    background: #1b2b22;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .game-container {
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    .brand h1 {
+        font-size: 19px;
+    }
+
+    .score-box {
+        padding: 8px 14px;
+    }
+
+    .control-btn {
+        width: 50px;
+        height: 44px;
+    }
+
+    footer {
+        font-size: 10px;
+    }
+}
+
